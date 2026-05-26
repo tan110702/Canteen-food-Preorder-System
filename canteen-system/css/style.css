@@ -1,0 +1,1079 @@
+/* Universal Selector - Applies styles to all elements */
+*{
+    margin:0; /* Removes default margin */
+    padding:0; /* Removes default padding */
+    box-sizing:border-box; /* Includes padding and border inside element width/height */
+    font-family:Arial; /* Sets default font */
+}
+
+/* Body Styling */
+body{
+    background:#f4f4f4; /* Light gray background */
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:#ff6600; /* Orange background */
+    color:white; /* White text */
+
+    padding:15px 40px; /* Top-Bottom and Left-Right spacing */
+
+    display:flex; /* Flexbox layout */
+    justify-content:space-between; /* Space between items */
+    align-items:center; /* Center items vertically */
+
+    position:sticky; /* Sticky navbar */
+    top:0; /* Stick to top */
+    z-index:1000; /* Keeps navbar above other elements */
+}
+
+/* Navbar Heading */
+.navbar h2{
+    font-size:28px; /* Large heading size */
+}
+
+/* Navbar Links */
+.navbar a{
+    color:white; /* White links */
+    text-decoration:none; /* Removes underline */
+    margin-left:20px; /* Space between links */
+    font-size:18px; /* Link text size */
+    transition:0.3s; /* Smooth hover effect */
+}
+
+/* Navbar Hover Effect */
+.navbar a:hover{
+    color:yellow; /* Changes color on hover */
+}
+
+/* HEADER */
+
+.menu-header{
+    text-align:center; /* Center text */
+    padding:40px 20px; /* Spacing around header */
+}
+
+/* Main Heading */
+.menu-header h1{
+    font-size:45px; /* Large font size */
+    color:#333; /* Dark gray color */
+}
+
+/* Header Paragraph */
+.menu-header p{
+    margin-top:10px; /* Space above text */
+    color:gray; /* Gray text */
+    font-size:18px; /* Text size */
+}
+
+/* FOOD CARDS */
+
+.food-container{
+    display:flex; /* Flexbox layout */
+    flex-wrap:wrap; /* Allows cards to wrap */
+
+    justify-content:center; /* Centers cards */
+
+    gap:25px; /* Space between cards */
+
+    padding:30px; /* Container padding */
+}
+
+/* Individual Food Card */
+.food-card{
+    width:280px; /* Fixed card width */
+
+    background:white; /* White background */
+
+    border-radius:20px; /* Rounded corners */
+
+    overflow:hidden; /* Hides overflow */
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.1); /* Shadow effect */
+
+    transition:0.3s; /* Smooth hover transition */
+}
+
+/* Food Card Hover Effect */
+.food-card:hover{
+    transform:translateY(-8px); /* Moves card upward */
+}
+
+/* IMAGE */
+
+.image-box{
+    overflow:hidden; /* Prevents image overflow */
+}
+
+/* Food Image */
+.food-image{
+    width:100%; /* Full width */
+    height:220px; /* Fixed height */
+    object-fit:cover; /* Covers image area */
+
+    transition:0.5s; /* Smooth zoom effect */
+}
+
+/* Image Hover Zoom */
+.food-card:hover .food-image{
+    transform:scale(1.08); /* Slight image zoom */
+}
+
+/* CONTENT */
+
+.food-content{
+    padding:20px; /* Inner spacing */
+}
+
+/* Food Title */
+.food-content h2{
+    margin-bottom:10px; /* Space below heading */
+    color:#222; /* Dark text color */
+}
+
+/* Price Styling */
+.price{
+    font-size:22px; /* Bigger font */
+    color:#ff6600; /* Orange color */
+    font-weight:bold; /* Bold text */
+    margin-bottom:15px; /* Space below price */
+}
+
+/* CART ROW */
+
+.cart-row{
+    display:flex; /* Flexbox layout */
+    gap:10px; /* Space between elements */
+}
+
+/* Quantity Input */
+.cart-row input{
+    width:70px; /* Fixed width */
+    padding:10px; /* Inner spacing */
+
+    border:1px solid #ccc; /* Light border */
+    border-radius:8px; /* Rounded corners */
+}
+
+/* Add to Cart Button */
+.cart-row button{
+    flex:1; /* Takes remaining width */
+
+    border:none; /* Removes border */
+
+    background:#28a745; /* Green background */
+
+    color:white; /* White text */
+
+    border-radius:8px; /* Rounded corners */
+
+    cursor:pointer; /* Pointer cursor */
+
+    font-size:16px; /* Text size */
+
+    transition:0.3s; /* Smooth hover effect */
+}
+
+/* Button Hover */
+.cart-row button:hover{
+    background:#218838; /* Darker green */
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    /* Navbar Mobile Layout */
+    .navbar{
+        flex-direction:column; /* Stack items vertically */
+        gap:10px; /* Space between items */
+    }
+
+    /* Navbar Links Mobile */
+    .navbar a{
+        margin:0 10px; /* Smaller spacing */
+    }
+
+    /* Smaller Heading */
+    .menu-header h1{
+        font-size:32px;
+    }
+}
+
+/* Success Message */
+.success-message{
+    background:#28a745; /* Green background */
+    color:white; /* White text */
+
+    width:300px; /* Fixed width */
+
+    margin:20px auto; /* Center horizontally */
+
+    padding:15px; /* Inner spacing */
+
+    text-align:center; /* Center text */
+
+    border-radius:10px; /* Rounded corners */
+
+    font-weight:bold; /* Bold text */
+}
+
+/* CART PAGE */
+
+.cart-page{
+    padding:30px; /* Page padding */
+}
+
+/* Cart Page Heading */
+.cart-page h1{
+    text-align:center; /* Center heading */
+    margin-bottom:30px; /* Space below */
+    color:#333; /* Dark gray */
+}
+
+/* CART CONTAINER */
+
+.cart-container{
+    display:flex; /* Flex layout */
+    flex-direction:column; /* Vertical layout */
+    gap:20px; /* Space between cards */
+}
+
+/* CART CARD */
+
+.cart-card{
+    background:white; /* White background */
+
+    border-radius:15px; /* Rounded corners */
+
+    display:flex; /* Flex layout */
+
+    align-items:center; /* Center items vertically */
+
+    padding:20px; /* Inner spacing */
+
+    gap:20px; /* Space between items */
+
+    box-shadow:0 4px 10px rgba(0,0,0,0.1); /* Shadow */
+}
+
+/* IMAGE */
+
+.cart-image{
+    width:140px; /* Fixed width */
+    height:140px; /* Fixed height */
+
+    object-fit:cover; /* Image fit */
+
+    border-radius:15px; /* Rounded image */
+}
+
+/* DETAILS */
+
+.cart-details{
+    flex:1; /* Takes remaining space */
+}
+
+/* Cart Item Title */
+.cart-details h2{
+    margin-bottom:10px;
+}
+
+/* Cart Details Text */
+.cart-details p{
+    margin-bottom:8px;
+    font-size:17px;
+}
+
+/* REMOVE BUTTON */
+
+.remove-btn{
+    display:inline-block;
+
+    margin-top:10px;
+
+    background:red;
+
+    color:white;
+
+    padding:10px 15px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    transition:0.3s;
+}
+
+/* Remove Button Hover */
+.remove-btn:hover{
+    background:darkred;
+}
+
+/* TOTAL BOX */
+
+.total-box{
+    background:white;
+
+    margin-top:30px;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Order Button */
+.order-btn{
+    display:inline-block;
+
+    margin-top:15px;
+
+    background:#28a745;
+
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    transition:0.3s;
+}
+
+/* Order Button Hover */
+.order-btn:hover{
+    background:#218838;
+}
+
+/* EMPTY CART */
+
+.empty-cart{
+    text-align:center;
+
+    margin-top:100px;
+}
+
+/* Empty Cart Link */
+.empty-cart a{
+    display:inline-block;
+
+    margin-top:20px;
+
+    background:#ff6600;
+
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    /* Stack Cart Card Items */
+    .cart-card{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    /* Responsive Cart Image */
+    .cart-image{
+        width:100%;
+        height:220px;
+    }
+}
+
+/* SUCCESS PAGE */
+
+.success-page{
+    height:80vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+}
+
+/* SUCCESS CARD */
+
+.success-card{
+    background:white;
+
+    width:450px;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+
+    animation:pop 0.5s ease;
+}
+
+/* ICON */
+
+.success-icon{
+    font-size:80px;
+
+    color:#28a745;
+
+    margin-bottom:20px;
+}
+
+/* TEXT */
+
+.success-card h1{
+    margin-bottom:15px;
+
+    color:#333;
+}
+
+.success-card p{
+    color:gray;
+
+    margin-bottom:10px;
+}
+
+/* ORDER INFO */
+
+.order-info{
+    background:#f4f4f4;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    margin-top:20px;
+
+    text-align:left;
+}
+
+/* Order Info Text */
+.order-info p{
+    margin-bottom:10px;
+
+    color:#333;
+}
+
+/* BUTTONS */
+
+.success-buttons{
+    margin-top:25px;
+
+    display:flex;
+
+    gap:15px;
+
+    justify-content:center;
+}
+
+/* Menu and Logout Buttons */
+.menu-btn,
+.logout-btn{
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:0.3s;
+}
+
+/* Menu Button */
+.menu-btn{
+    background:#ff6600;
+}
+
+/* Logout Button */
+.logout-btn{
+    background:#dc3545;
+}
+
+/* Hover Effects */
+.menu-btn:hover{
+    background:#e65c00;
+}
+
+.logout-btn:hover{
+    background:#bb2d3b;
+}
+
+/* ANIMATION */
+
+@keyframes pop{
+
+    0%{
+        transform:scale(0.7);
+        opacity:0;
+    }
+
+    100%{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:500px){
+
+    /* Responsive Success Card */
+    .success-card{
+        width:100%;
+    }
+
+    /* Stack Buttons */
+    .success-buttons{
+        flex-direction:column;
+    }
+}
+
+/* AUTH PAGES */
+
+.auth-body{
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #ff6600,
+    #ff9966
+    );
+}
+
+/* CONTAINER */
+
+.auth-container{
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+}
+
+/* CARD */
+
+.auth-card{
+    width:400px;
+
+    background:rgba(255,255,255,0.2);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,0.3);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    color:white;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+
+    animation:fadeIn 0.5s ease;
+}
+
+/* ICON */
+
+.auth-icon{
+    font-size:60px;
+
+    margin-bottom:20px;
+}
+
+/* TEXT */
+
+.auth-card h1{
+    margin-bottom:10px;
+}
+
+.auth-card p{
+    margin-bottom:25px;
+}
+
+/* INPUT GROUP */
+
+.input-group{
+    background:white;
+
+    border-radius:10px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:12px;
+
+    margin-bottom:20px;
+}
+
+/* Input Group Icon */
+.input-group i{
+    color:#ff6600;
+
+    margin-right:10px;
+}
+
+/* Input Field */
+.input-group input{
+    border:none;
+
+    outline:none;
+
+    width:100%;
+
+    font-size:16px;
+}
+
+/* BUTTON */
+
+.auth-btn{
+    width:100%;
+
+    background:#28a745;
+
+    border:none;
+
+    color:white;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+/* Button Hover */
+.auth-btn:hover{
+    background:#218838;
+}
+
+/* LINKS */
+
+.auth-link{
+    margin-top:20px;
+}
+
+/* Auth Links */
+.auth-link a{
+    color:yellow;
+
+    text-decoration:none;
+
+    font-weight:bold;
+}
+
+/* ERROR */
+
+.error-message{
+    background:red;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:500px){
+
+    /* Responsive Auth Card */
+    .auth-card{
+        width:100%;
+        padding:30px 20px;
+    }
+}
+
+/* ADMIN DASHBOARD */
+
+.admin-dashboard{
+    padding:40px;
+}
+
+/* Dashboard Heading */
+.admin-dashboard h1{
+    text-align:center;
+    margin-bottom:40px;
+    color:#333;
+}
+
+/* DASHBOARD CARDS */
+
+.dashboard-cards{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+}
+
+/* Dashboard Card */
+.dashboard-card{
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+    transition:0.3s;
+}
+
+/* Dashboard Card Hover */
+.dashboard-card:hover{
+    transform:translateY(-8px);
+}
+
+/* Dashboard Icon */
+.dashboard-card i{
+    font-size:50px;
+
+    color:#ff6600;
+
+    margin-bottom:20px;
+}
+
+/* Dashboard Number */
+.dashboard-card h2{
+    margin-bottom:10px;
+
+    font-size:35px;
+}
+
+/* ADD FOOD PAGE */
+
+.add-food-page{
+    height:80vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+}
+
+/* FORM CARD */
+
+.food-form-card{
+    width:450px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Form Heading */
+.food-form-card h1{
+    text-align:center;
+
+    margin-bottom:30px;
+}
+
+/* FORM */
+
+.food-form-card form{
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+/* Input Fields */
+.food-form-card input{
+    padding:14px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:16px;
+}
+
+/* Submit Button */
+.food-form-card button{
+    background:#28a745;
+
+    color:white;
+
+    border:none;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+/* Hover Effect */
+.food-form-card button:hover{
+    background:#218838;
+}
+
+/* MOBILE */
+
+@media(max-width:500px){
+
+    /* Responsive Form Card */
+    .food-form-card{
+        width:100%;
+    }
+}
+
+/* ADMIN ORDERS PAGE */
+
+.admin-orders-page{
+    padding:40px;
+}
+
+/* Orders Page Heading */
+.admin-orders-page h1{
+    text-align:center;
+    margin-bottom:35px;
+    color:#333;
+}
+
+/* TABLE WRAPPER */
+
+.orders-wrapper{
+    overflow-x:auto;
+}
+
+/* TABLE */
+
+.modern-orders-table{
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* HEADER */
+
+.modern-orders-table th{
+    background:#ff6600;
+
+    color:white;
+
+    padding:18px;
+
+    font-size:17px;
+}
+
+/* ROWS */
+
+.modern-orders-table td{
+    padding:18px;
+
+    text-align:center;
+
+    border-bottom:1px solid #eee;
+}
+
+/* Row Hover */
+.modern-orders-table tr:hover{
+    background:#f9f9f9;
+}
+
+/* STATUS BADGES */
+
+.status-badge{
+    padding:8px 14px;
+
+    border-radius:20px;
+
+    color:white;
+
+    font-size:14px;
+
+    font-weight:bold;
+}
+
+/* Preparing Status */
+.preparing{
+    background:#ffc107;
+    color:black;
+}
+
+/* Ready Status */
+.ready{
+    background:#28a745;
+}
+
+/* Delivered Status */
+.delivered{
+    background:#007bff;
+}
+
+/* BUTTONS */
+
+.order-action-buttons{
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+}
+
+/* Action Buttons */
+.prepare-btn,
+.ready-btn,
+.deliver-btn{
+    text-decoration:none;
+
+    color:white;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    font-size:14px;
+
+    transition:0.3s;
+}
+
+/* Prepare Button */
+.prepare-btn{
+    background:#ffc107;
+    color:black;
+}
+
+/* Ready Button */
+.ready-btn{
+    background:#28a745;
+}
+
+/* Deliver Button */
+.deliver-btn{
+    background:#007bff;
+}
+
+/* Hover Effects */
+.prepare-btn:hover{
+    opacity:0.8;
+}
+
+.ready-btn:hover{
+    opacity:0.8;
+}
+
+.deliver-btn:hover{
+    opacity:0.8;
+}
+
+/* EMPTY */
+
+.empty-orders{
+    text-align:center;
+
+    margin-top:100px;
+
+    color:gray;
+}
+
+/* Empty Orders Icon */
+.empty-orders i{
+    font-size:80px;
+
+    margin-bottom:20px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    /* Responsive Page Padding */
+    .admin-orders-page{
+        padding:20px;
+    }
+
+    /* Smaller Table Padding */
+    .modern-orders-table th,
+    .modern-orders-table td{
+        padding:12px;
+    }
+
+    /* Stack Buttons */
+    .order-action-buttons{
+        flex-direction:column;
+    }
+}
+
+/* ORDER ITEMS */
+
+.order-items{
+    line-height:1.8; /* Space between lines */
+}`
